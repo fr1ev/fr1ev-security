@@ -1,8 +1,8 @@
 {
   "online": true,
-  "last_heartbeat": 1796632283,
-  "updated_at": "2026-12-07T08:31:23+00:00",
-  "next_expected": 1796632583,
+  "last_heartbeat": 1796632585,
+  "updated_at": "2026-12-07T08:36:25+00:00",
+  "next_expected": 1796632885,
   "offline_after": 900,
   "source": "fr1ev-security-bot"
 }
